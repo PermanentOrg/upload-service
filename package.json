@@ -65,7 +65,7 @@
 		"winston": "^3.19.0"
 	},
 	"devDependencies": {
-		"@tsconfig/node26": "^26.0.1",
+		"@tsconfig/node26": "^26.0.2",
 		"@types/express": "^5.0.6",
 		"@types/jest": "^30.0.0",
 		"@types/node": "^26.6.5",
